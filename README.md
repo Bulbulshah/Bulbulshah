@@ -9,7 +9,7 @@
 
 - 🔭 I’m currently Studying **Object Oriented Program (OOP)**
 
-- 🌱 I’m currently learning **Python , AI Automation **
+- 🌱 I’m currently learning ** Python and  AI Automation **
 
 - 💬 Ask me about **C++ and Python**
 
