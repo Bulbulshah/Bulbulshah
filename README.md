@@ -9,9 +9,9 @@
 
 - 🔭 I’m currently Studying **Object Oriented Program (OOP)**
 
-- 🌱 I’m currently learning **JAVA**
+- 🌱 I’m currently learning **Python , AI Automation **
 
-- 💬 Ask me about **C++ and Java**
+- 💬 Ask me about **C++ and Python**
 
 - 📫 How to reach me **bulbulgojo@gmail.com**
 
